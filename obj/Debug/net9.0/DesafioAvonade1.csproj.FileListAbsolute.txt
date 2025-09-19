@@ -1,0 +1,14 @@
+C:\Testes Programação\Csharp\DesafioAvonade1\bin\Debug\net9.0\DesafioAvonade1.exe
+C:\Testes Programação\Csharp\DesafioAvonade1\bin\Debug\net9.0\DesafioAvonade1.deps.json
+C:\Testes Programação\Csharp\DesafioAvonade1\bin\Debug\net9.0\DesafioAvonade1.runtimeconfig.json
+C:\Testes Programação\Csharp\DesafioAvonade1\bin\Debug\net9.0\DesafioAvonade1.dll
+C:\Testes Programação\Csharp\DesafioAvonade1\bin\Debug\net9.0\DesafioAvonade1.pdb
+C:\Testes Programação\Csharp\DesafioAvonade1\obj\Debug\net9.0\DesafioAvonade1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Testes Programação\Csharp\DesafioAvonade1\obj\Debug\net9.0\DesafioAvonade1.AssemblyInfoInputs.cache
+C:\Testes Programação\Csharp\DesafioAvonade1\obj\Debug\net9.0\DesafioAvonade1.AssemblyInfo.cs
+C:\Testes Programação\Csharp\DesafioAvonade1\obj\Debug\net9.0\DesafioAvonade1.csproj.CoreCompileInputs.cache
+C:\Testes Programação\Csharp\DesafioAvonade1\obj\Debug\net9.0\DesafioAvonade1.dll
+C:\Testes Programação\Csharp\DesafioAvonade1\obj\Debug\net9.0\refint\DesafioAvonade1.dll
+C:\Testes Programação\Csharp\DesafioAvonade1\obj\Debug\net9.0\DesafioAvonade1.pdb
+C:\Testes Programação\Csharp\DesafioAvonade1\obj\Debug\net9.0\DesafioAvonade1.genruntimeconfig.cache
+C:\Testes Programação\Csharp\DesafioAvonade1\obj\Debug\net9.0\ref\DesafioAvonade1.dll
